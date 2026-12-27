@@ -52,6 +52,7 @@ models/
 !**/cheasheet/*.jpeg
 !**/assets/**
 !**/docs/**
+!**/linh_tinh/**
 
 # ==========================================
 # 4. TRỌNG SỐ MÔ HÌNH (WEIGHTS & CHECKPOINTS)
