@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../linh_tinh/images/kien_truc_llm_hien_dai_llama3_8b.png" alt="Kiến trúc LLM hiện đại - Llama 3 8B" width="800" style="max-width: 100%; height: auto; border-radius: 8px;" />
+  <img src="../linh_tinh/imgs/kien_truc_llm_hien_dai_llama3_8b.png" alt="Kiến trúc LLM hiện đại - Llama 3 8B" width="800" style="max-width: 100%; height: auto; border-radius: 8px;" />
 </p>
 
 ## Ý nghĩa từng bước
